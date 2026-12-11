@@ -40,12 +40,6 @@ I like following those ideas as far as they go, especially when different areas 
 
 ## What I'm Working On
 
-### Algorithms & Competitive Programming
-
-I'm building my foundations in algorithms and problem solving, mainly with C++.
-
-I've participated in programming olympiad competitions and I'm still early in competitive programming. I'm currently getting into Codeforces-style problems and strengthening my problem-solving skills step by step.
-
 ### Software & Systems
 
 I prefer building complete systems over isolated scripts. I'm interested in architecture, Linux environments, containers, virtualization, server infrastructure, and understanding how the pieces of a system interact.
@@ -58,13 +52,11 @@ I still care about understanding what the code and systems are actually doing. A
 
 ## Projects
 
-### ONX Manager
+### [ONX Manager](https://github.com/mohamed-hisham-swidan/onx-manager)
 
-A Minecraft server management project focused on servers, infrastructure, and the systems around them.
+A self-hosted Minecraft server panel for Docker, with version compatibility checks, automatic rollback, Modrinth/CurseForge support, and Git branching.
 
 **Status:** Active development
-
-The project is still being built and will be published when it is ready.
 
 ### Axiom World Engine
 
