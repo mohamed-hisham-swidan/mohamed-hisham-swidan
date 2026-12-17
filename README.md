@@ -44,7 +44,6 @@ The project started with a practical problem — how to test changes and recover
 
 Available for scoped backend development, API integrations, browser automation, data processing, Telegram and Discord bots, Linux VPS troubleshooting, Docker deployments, and backup recovery. Open to white-label work for agencies and small teams.
 
-**Async, written communication only.** [Email](mailto:mohamed.hisham.swidan@gmail.com) · [Reddit](https://www.reddit.com/user/Warm-Inside-4108/) · Discord `_onyx__123`
 
 ## Languages & Tools
 
