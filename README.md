@@ -6,7 +6,8 @@
 
 Python · FastAPI · Linux · Docker · Automation
 
-[![Email](https://img.shields.io/badge/Email-20232A?style=flat-square&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Email](https://img.shields.io/badge/Email-20232A?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamed.hisham.swidan@gmail.com
+)
 ![Discord](https://img.shields.io/badge/Discord-_onyx__123-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 <br clear="right" />
