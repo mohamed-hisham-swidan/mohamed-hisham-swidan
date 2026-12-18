@@ -22,7 +22,7 @@ I build practical tools, debug complex systems, and enjoy understanding how thin
 
 A Docker-based Minecraft server management platform built around **safe upgrades, isolated testing, and reliable recovery**.
 
-The project started with a practical problem — to test changes and recover from failures without risking a live server or its world data.
+The project started with a practical problem — how to test changes and recover from failures without risking a live server or its world data.
 
 **Stack** — Python · FastAPI · Async SQLAlchemy · SQLite (WAL) · Docker · React 19 · TypeScript · Vite · Electron
 
