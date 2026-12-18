@@ -1,4 +1,3 @@
-
 <img align="right" width="160" src="https://github.com/mohamed-hisham-swidan.png" alt="Mohamed Hisham Swidan" />
 
 ### Mohamed Hisham Swidan
@@ -41,6 +40,8 @@ The project started with a practical problem — how to test changes and recover
 
 ## Availability
 
+**Discord:** `_onyx_123`
+
 Available for scoped backend development, API integrations, browser automation, data processing, Telegram and Discord bots, Linux VPS troubleshooting, Docker deployments, and backup recovery. Open to white-label work for agencies and small teams.
 
 
@@ -59,7 +60,7 @@ Available for scoped backend development, API integrations, browser automation, 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05050?style=flat-square&logo=git&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ## Development Approach
