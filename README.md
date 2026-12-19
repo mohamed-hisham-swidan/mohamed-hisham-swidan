@@ -6,7 +6,8 @@
 
 Python · FastAPI · Linux · Docker ·  Full-Stack & Linux Develope
 
-[![Email](https://img.shields.io/badge/Email-20232A?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mohamed.hisham.swidan@gmail.com)[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/Warm-Inside-4108/)
+[![Email](https://img.shields.io/badge/Email-20232A?style=flat-square&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=mohamed.hisham.swidan@gmail.com)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=flat-square&logo=reddit&logoColor=white)](https://www.reddit.com/user/Warm-Inside-4108/)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1134392314136109076)
 
 ## About
